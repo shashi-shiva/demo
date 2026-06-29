@@ -1,2 +1,1 @@
-shashi is good
-this is the blunder
+shashi is goof 
