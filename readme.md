@@ -1,2 +1,2 @@
-shashi is goof 
-shashi is goof 1
+This is my demo traning repo
+
